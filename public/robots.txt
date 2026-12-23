@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reliableindustrial.co.in/sitemap.xml
+Host: https://reliableindustrial.co.in
