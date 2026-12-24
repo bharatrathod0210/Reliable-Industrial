@@ -4,15 +4,15 @@ export default function BrandLogo({ variant = 'dark', size = 'md', className = '
   const isLight = variant === 'light';
   const sizeClasses =
     size === 'lg'
-      ? 'h-20 sm:h-24'
-      : 'h-14 sm:h-16';
+      ? 'h-16 sm:h-20'
+      : 'h-12 sm:h-14';
 
   return (
     <div
       className={`inline-flex items-center select-none transition-all duration-300 ${
         isLight
           ? ''
-          : 'rounded-xl bg-white/95 px-4 py-1.5 shadow-sm ring-1 ring-white/20'
+          : 'rounded-xl bg-[#FAF4EC] px-3.5 py-1.5 shadow-sm ring-1 ring-white/25'
       } ${className}`}
     >
       <img
