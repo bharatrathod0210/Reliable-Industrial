@@ -2,6 +2,7 @@ import React, { useRef, useState } from 'react';
 import { motion, useScroll, useTransform, useSpring, useMotionValueEvent } from 'framer-motion';
 import { ArrowRight, CheckCircle2, ChevronLeft, ChevronRight } from 'lucide-react';
 import { SCROLL_CHAPTERS } from '../data/catalog';
+import { scrollToSection } from '../utils/scrollToSection';
 
 const CHAPTER_GLOWS = [
   'radial-gradient(circle at 68% 42%, rgba(29, 100, 184, 0.36), transparent 60%)',
@@ -252,21 +253,22 @@ export default function FreezeShowcaseSection({ onSelectCategory }) {
                           ))}
                         </div>
 
-                        <a
-                          href="#products"
-                          onClick={() =>
+                        <button
+                          type="button"
+                          onClick={() => {
                             onSelectCategory(
                               chap.id === 'automation'
                                 ? 'plc-hmi'
                                 : chap.id === 'sensing'
                                   ? 'sensors'
                                   : chap.id
-                            )
-                          }
-                          className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#F97316] hover:text-white transition"
+                            );
+                            scrollToSection('products');
+                          }}
+                          className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#F97316] hover:text-white transition cursor-pointer"
                         >
                           View in Catalog <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
-                        </a>
+                        </button>
                       </div>
                     </motion.div>
                   );

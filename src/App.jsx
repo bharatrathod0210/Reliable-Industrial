@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { MotionConfig } from 'framer-motion';
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
@@ -7,10 +7,18 @@ import FreezeShowcaseSection from './components/FreezeShowcaseSection';
 import ProductCatalogSection from './components/ProductCatalogSection';
 import WhyReliableSection from './components/WhyReliableSection';
 import ContactAndFooter from './components/ContactAndFooter';
+import { scrollToSection } from './utils/scrollToSection';
 
 export default function App() {
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [selectedBrand, setSelectedBrand] = useState('all');
+
+  useEffect(() => {
+    if (window.location.hash) {
+      const targetId = window.location.hash.slice(1);
+      setTimeout(() => scrollToSection(targetId), 50);
+    }
+  }, []);
 
   return (
     <MotionConfig reducedMotion="user">

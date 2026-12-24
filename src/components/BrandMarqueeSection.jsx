@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 import { AUTHORISED_BRANDS } from '../data/catalog';
+import { scrollToSection } from '../utils/scrollToSection';
 
 const BRAND_COLORS = {
   schneider: '#009530',
@@ -96,14 +97,17 @@ export default function BrandMarqueeSection({ selectedBrand, onSelectBrand }) {
                         loading="lazy"
                       />
                     </div>
-                    <a
-                      href="#products"
-                      onClick={() => onSelectBrand(brand.name)}
+                    <button
+                      type="button"
+                      onClick={() => {
+                        onSelectBrand(brand.name);
+                        scrollToSection('products');
+                      }}
                       aria-label={`Explore ${brand.name} products`}
-                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition-all duration-300 group-hover:bg-[#0B3B75] group-hover:text-white group-hover:scale-105"
+                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition-all duration-300 group-hover:bg-[#0B3B75] group-hover:text-white group-hover:scale-105 cursor-pointer"
                     >
                       <ArrowUpRight className="h-4 w-4" />
-                    </a>
+                    </button>
                   </div>
 
                   <div className="mt-5 flex items-center justify-between">
@@ -133,13 +137,16 @@ export default function BrandMarqueeSection({ selectedBrand, onSelectBrand }) {
                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
                     Authorised Stockist
                   </span>
-                  <a
-                    href="#products"
-                    onClick={() => onSelectBrand(brand.name)}
-                    className="font-semibold text-[#0B3B75] group-hover:text-[#C84016] transition"
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onSelectBrand(brand.name);
+                      scrollToSection('products');
+                    }}
+                    className="font-semibold text-[#0B3B75] group-hover:text-[#C84016] transition cursor-pointer"
                   >
                     Explore Products →
-                  </a>
+                  </button>
                 </div>
               </motion.article>
             );

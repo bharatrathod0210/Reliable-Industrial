@@ -3,13 +3,14 @@ import { motion, useScroll, useSpring, AnimatePresence } from 'framer-motion';
 import { Phone, Mail, Menu, X, ArrowUpRight } from 'lucide-react';
 import BrandLogo from './BrandLogo';
 import { COMPANY_INFO } from '../data/catalog';
+import { scrollToSection } from '../utils/scrollToSection';
 
 const NAV_LINKS = [
-  { label: 'Brands', href: '#brands' },
-  { label: 'Solutions', href: '#showcase' },
-  { label: 'Products', href: '#products' },
-  { label: 'About', href: '#solutions' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Brands', id: 'brands' },
+  { label: 'Solutions', id: 'showcase' },
+  { label: 'Products', id: 'products' },
+  { label: 'About', id: 'solutions' },
+  { label: 'Contact', id: 'contact' },
 ];
 
 export default function Navbar() {
@@ -25,6 +26,12 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  const handleNavClick = (e, id) => {
+    e.preventDefault();
+    setMobileOpen(false);
+    scrollToSection(id);
+  };
+
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 ${
@@ -38,7 +45,12 @@ export default function Navbar() {
       />
 
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2.5 sm:px-6 lg:px-8">
-        <a href="#top" aria-label="Reliable Industrial Home" className="focus:outline-none">
+        <a
+          href="/"
+          onClick={(e) => handleNavClick(e, 'top')}
+          aria-label="Reliable Industrial Home"
+          className="focus:outline-none"
+        >
           <BrandLogo variant="light" />
         </a>
 
@@ -48,13 +60,14 @@ export default function Navbar() {
           className="hidden md:flex items-center gap-1 rounded-full bg-slate-100/90 p-1 border border-slate-200/60"
         >
           {NAV_LINKS.map((item) => {
-            const isHovered = hoveredLink === item.href;
+            const isHovered = hoveredLink === item.id;
             return (
-              <a
-                key={item.href}
-                href={item.href}
-                onMouseEnter={() => setHoveredLink(item.href)}
-                className={`relative rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
+              <button
+                key={item.id}
+                type="button"
+                onClick={(e) => handleNavClick(e, item.id)}
+                onMouseEnter={() => setHoveredLink(item.id)}
+                className={`relative rounded-full px-4 py-1.5 text-sm font-medium transition-colors cursor-pointer ${
                   isHovered ? 'text-slate-950' : 'text-slate-600'
                 }`}
               >
@@ -66,7 +79,7 @@ export default function Navbar() {
                   />
                 )}
                 <span className="relative z-10">{item.label}</span>
-              </a>
+              </button>
             );
           })}
         </nav>
@@ -106,15 +119,15 @@ export default function Navbar() {
           >
             <div className="flex flex-col px-4 py-4 space-y-1">
               {NAV_LINKS.map((item) => (
-                <a
-                  key={item.href}
-                  href={item.href}
-                  onClick={() => setMobileOpen(false)}
-                  className="flex items-center justify-between rounded-xl px-4 py-3 text-base font-semibold text-slate-800 hover:bg-slate-100"
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={(e) => handleNavClick(e, item.id)}
+                  className="flex items-center justify-between rounded-xl px-4 py-3 text-base font-semibold text-slate-800 hover:bg-slate-100 text-left cursor-pointer"
                 >
                   {item.label}
                   <ArrowUpRight className="h-4 w-4 text-slate-400" />
-                </a>
+                </button>
               ))}
               <div className="pt-3 mt-2 border-t border-slate-100 grid grid-cols-2 gap-2.5">
                 <a

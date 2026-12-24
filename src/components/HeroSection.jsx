@@ -2,6 +2,7 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, MapPin, ShieldCheck, Layers, Cpu, Zap, Gauge } from 'lucide-react';
 import { AUTHORISED_BRANDS, COMPANY_INFO } from '../data/catalog';
+import { scrollToSection } from '../utils/scrollToSection';
 
 const HERO_PILLARS = [
   { icon: Zap, label: 'LV Switchgear & ACBs' },
@@ -127,25 +128,27 @@ export default function HeroSection({ onSelectBrand }) {
             transition={{ duration: 0.65, delay: 0.28, ease: [0.22, 1, 0.36, 1] }}
             className="mt-8 flex flex-wrap items-center gap-3.5"
           >
-            <motion.a
+            <motion.button
+              type="button"
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.98 }}
-              href="#products"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#C84016] to-[#EA580C] px-7 py-3.5 text-sm sm:text-base font-semibold text-white shadow-[0_12px_32px_rgba(200,64,22,0.42)] transition"
+              onClick={() => scrollToSection('products')}
+              className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#C84016] to-[#EA580C] px-7 py-3.5 text-sm sm:text-base font-semibold text-white shadow-[0_12px_32px_rgba(200,64,22,0.42)] transition cursor-pointer"
             >
               Explore Product Catalog
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </motion.a>
+            </motion.button>
 
-            <motion.a
+            <motion.button
+              type="button"
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.98 }}
-              href="#showcase"
-              className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.07] px-6 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-md transition hover:bg-white/15"
+              onClick={() => scrollToSection('showcase')}
+              className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.07] px-6 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-md transition hover:bg-white/15 cursor-pointer"
             >
               <Layers className="h-4 w-4 text-sky-300" />
               Interactive Showcase
-            </motion.a>
+            </motion.button>
           </motion.div>
 
           {/* Office Address Strip */}
@@ -169,20 +172,23 @@ export default function HeroSection({ onSelectBrand }) {
         <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 items-center">
             {AUTHORISED_BRANDS.map((brand) => (
-              <motion.a
+              <motion.button
                 key={brand.id}
+                type="button"
                 whileHover={{ y: -2, scale: 1.02 }}
-                href="#products"
-                onClick={() => onSelectBrand(brand.name)}
+                onClick={() => {
+                  onSelectBrand(brand.name);
+                  scrollToSection('products');
+                }}
                 title={`View ${brand.name} products`}
-                className="flex h-20 items-center justify-center rounded-xl border border-slate-200/80 bg-white px-4 py-2.5 shadow-2xs transition hover:border-[#0B3B75]/40 hover:shadow-md"
+                className="flex h-20 items-center justify-center rounded-xl border border-slate-200/80 bg-white px-4 py-2.5 shadow-2xs transition hover:border-[#0B3B75]/40 hover:shadow-md cursor-pointer"
               >
                 <img
                   src={brand.logo}
                   alt={brand.name}
                   className="h-10 sm:h-12 w-auto max-w-[175px] object-contain"
                 />
-              </motion.a>
+              </motion.button>
             ))}
           </div>
         </div>
