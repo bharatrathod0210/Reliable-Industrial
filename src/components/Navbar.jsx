@@ -26,10 +26,16 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const handleNavClick = (e, id) => {
+  const handleNavClick = (e, id, isMobile = false) => {
     e.preventDefault();
-    setMobileOpen(false);
-    scrollToSection(id);
+    if (isMobile) {
+      setMobileOpen(false);
+      // Wait briefly so mobile drawer collapse does not cancel smooth scroll
+      scrollToSection(id, 180);
+    } else {
+      setMobileOpen(false);
+      scrollToSection(id);
+    }
   };
 
   return (
@@ -114,7 +120,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
             className="md:hidden overflow-hidden border-t border-slate-200 bg-white text-slate-900 shadow-2xl"
           >
             <div className="flex flex-col px-4 py-4 space-y-1">
@@ -122,8 +128,8 @@ export default function Navbar() {
                 <button
                   key={item.id}
                   type="button"
-                  onClick={(e) => handleNavClick(e, item.id)}
-                  className="flex items-center justify-between rounded-xl px-4 py-3 text-base font-semibold text-slate-800 hover:bg-slate-100 text-left cursor-pointer"
+                  onClick={(e) => handleNavClick(e, item.id, true)}
+                  className="flex items-center justify-between rounded-xl px-4 py-3 text-base font-semibold text-slate-800 hover:bg-slate-100 active:bg-slate-200 text-left cursor-pointer touch-manipulation"
                 >
                   {item.label}
                   <ArrowUpRight className="h-4 w-4 text-slate-400" />
