@@ -36,8 +36,11 @@ export default function WhyReliableSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-14">
           <div className="lg:col-span-7">
             <p className="text-sm font-semibold text-[#C84016]">About Reliable Industrial</p>
-            <h2 className="mt-2 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900">
-              Engineering Reliability for Every Industrial Panel.
+            <h2 className="mt-2 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-[-0.025em] text-slate-900 leading-[1.1]">
+              Engineering Reliability{' '}
+              <span className="font-serif-accent font-normal text-4xl sm:text-5xl lg:text-[56px] text-[#0B3B75]">
+                for Every Panel.
+              </span>
             </h2>
             <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
               Serving OEM machine builders, electrical panel fabricators, and manufacturing plants

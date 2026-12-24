@@ -17,8 +17,11 @@ export default function ContactAndFooter() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
               <div className="lg:col-span-6">
                 <p className="text-sm font-semibold text-[#F97316]">Connect With Us</p>
-                <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight">
-                  Reliable Industrial, Ahmedabad
+                <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-[-0.02em]">
+                  Reliable Industrial,{' '}
+                  <span className="font-serif-accent font-normal text-4xl sm:text-5xl text-[#FB923C]">
+                    Ahmedabad
+                  </span>
                 </h2>
                 <p className="mt-3 text-base text-slate-300 leading-relaxed">
                   Visit our office on Gandhi Road or reach{' '}
@@ -91,20 +94,20 @@ export default function ContactAndFooter() {
         </div>
       </section>
 
-      {/* Clean Corporate Footer */}
-      <footer className="bg-slate-950 text-slate-400 py-10 border-t border-slate-900">
+      {/* Clean White Corporate Footer */}
+      <footer className="bg-white text-slate-600 py-10 border-t border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div>
-            <BrandLogo variant="dark" size="lg" />
+            <BrandLogo variant="light" size="lg" />
             <p className="mt-3 text-xs text-slate-500">
               Authorised Distributor:{' '}
               {AUTHORISED_BRANDS.map((b) => b.name).join(' • ')}
             </p>
           </div>
           <div className="text-xs md:text-right space-y-1">
-            <p className="text-slate-300 font-medium">
+            <p className="text-slate-800 font-semibold">
               © {new Date().getFullYear()} {COMPANY_INFO.name} •{' '}
-              <a href={COMPANY_INFO.domain} className="text-sky-400 hover:underline">
+              <a href={COMPANY_INFO.domain} className="text-[#0B3B75] hover:underline">
                 reliableindustrial.co.in
               </a>
             </p>

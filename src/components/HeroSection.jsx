@@ -54,7 +54,7 @@ export default function HeroSection({ onSelectBrand }) {
       {/* Main Content */}
       <motion.div
         style={{ y: contentY }}
-        className="relative z-10 mx-auto w-full max-w-7xl flex-1 flex items-center px-4 py-12 sm:px-6 lg:px-8 lg:py-20"
+        className="relative z-10 mx-auto w-full max-w-7xl flex-1 flex items-center px-4 pt-10 pb-10 sm:px-6 lg:px-8 lg:py-20"
       >
         <div className="max-w-3xl">
           <motion.div
@@ -73,10 +73,10 @@ export default function HeroSection({ onSelectBrand }) {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-6 font-display text-4xl sm:text-5xl lg:text-[62px] font-bold tracking-tight text-white leading-[1.06]"
+            className="mt-6 font-display text-4xl sm:text-5xl lg:text-[58px] font-extrabold tracking-[-0.025em] text-white leading-[1.06]"
           >
             Precision{' '}
-            <span className="bg-gradient-to-r from-[#FB923C] via-[#F97316] to-amber-200 bg-clip-text text-transparent">
+            <span className="font-serif-accent font-normal text-5xl sm:text-6xl lg:text-[68px] bg-gradient-to-r from-[#FB923C] via-[#F97316] to-amber-200 bg-clip-text text-transparent pr-1">
               Industrial Switchgear
             </span>{' '}
             &amp; Plant Automation.

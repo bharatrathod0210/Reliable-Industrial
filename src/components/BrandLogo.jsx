@@ -1,18 +1,18 @@
 import React from 'react';
 
-export default function BrandLogo({ variant = 'dark', size = 'md', className = '' }) {
+export default function BrandLogo({ variant = 'light', size = 'md', className = '' }) {
   const isLight = variant === 'light';
   const sizeClasses =
     size === 'lg'
-      ? 'h-16 sm:h-20'
-      : 'h-12 sm:h-14';
+      ? 'h-14 sm:h-16'
+      : 'h-10 sm:h-12';
 
   return (
     <div
       className={`inline-flex items-center select-none transition-all duration-300 ${
         isLight
           ? ''
-          : 'rounded-xl bg-[#FAF4EC] px-3.5 py-1.5 shadow-sm ring-1 ring-white/25'
+          : 'rounded-xl bg-white px-3.5 py-1.5 shadow-sm'
       } ${className}`}
     >
       <img

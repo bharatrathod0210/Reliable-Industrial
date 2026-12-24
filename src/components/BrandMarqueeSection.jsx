@@ -48,8 +48,11 @@ export default function BrandMarqueeSection({ selectedBrand, onSelectBrand }) {
           <span className="inline-block rounded-full bg-orange-50 px-3.5 py-1 text-xs font-semibold text-[#C84016] border border-orange-200/70">
             Authorised Channel Partners
           </span>
-          <h2 className="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900">
-            Six Global Leaders. Direct Factory Supply.
+          <h2 className="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-[-0.025em] text-slate-900 leading-[1.1]">
+            Six Global Leaders.{' '}
+            <span className="font-serif-accent font-normal text-4xl sm:text-5xl lg:text-[56px] text-[#0B3B75]">
+              Direct Factory Supply.
+            </span>
           </h2>
           <p className="mt-3 text-base sm:text-lg text-slate-600">
             Select any partner brand below to filter genuine switchgears, drives, PLCs, and

@@ -36,7 +36,7 @@ export const AUTHORISED_BRANDS = [
   },
   {
     id: 'lnt',
-    name: 'L&T (Lauritz Knudsen)',
+    name: 'Lauritz Knudsen (L&K / L&T)',
     logo: '/logos/lnt.svg',
     country: 'India',
     specialty: 'Heavy-duty Air Circuit Breakers, D-Sine MCCBs, MNX contactors, and metering solutions.',
@@ -74,11 +74,11 @@ export const SCROLL_CHAPTERS = [
     step: '01',
     eyebrow: 'Power Distribution',
     title: 'Air Circuit Breakers & High-Fault Switchgear',
-    subtitle: 'Schneider EasyPact • Siemens SENTRON • L&T U-Power Omega',
+    subtitle: 'Schneider EasyPact • Siemens SENTRON • Lauritz Knudsen U-Power Omega',
     description:
       'Engineered to isolate electrical faults in milliseconds across main PCCs, MCC panels, and factory sub-distribution boards with certified microprocessor protection.',
     image: '/images/prod-acb.jpg',
-    brands: ['Schneider Electric', 'Siemens', 'L&T'],
+    brands: ['Schneider Electric', 'Siemens', 'Lauritz Knudsen (L&K)'],
     specs: [
       { label: 'Frame Rating', value: '630A – 6300A' },
       { label: 'Breaking Capacity', value: 'Up to 100 kA' },
@@ -126,7 +126,7 @@ export const SCROLL_CHAPTERS = [
     description:
       'Reliable non-contact object detection, ATEX hazardous-area intrinsic safety barriers, and Class 0.5S multifunction power metering for smart manufacturing.',
     image: '/images/prod-proximity.jpg',
-    brands: ['Pepperl+Fuchs (P&F)', 'Schneider Electric', 'Siemens', 'L&T'],
+    brands: ['Pepperl+Fuchs (P&F)', 'Schneider Electric', 'Siemens', 'Lauritz Knudsen (L&K)'],
     specs: [
       { label: 'Protection', value: 'IP67 / IP69K' },
       { label: 'Safety Grade', value: 'ATEX / IECEx Ex-i' },
@@ -153,7 +153,7 @@ export const PRODUCTS = [
     category: 'switchgear',
     name: 'Air Circuit Breakers (ACB)',
     partSeries: 'EasyPact MVS • SENTRON 3WL • L&T U-Power Omega',
-    brands: ['Schneider Electric', 'Siemens', 'L&T (Lauritz Knudsen)'],
+    brands: ['Schneider Electric', 'Siemens', 'Lauritz Knudsen (L&K / L&T)'],
     image: '/images/prod-acb.jpg',
     rating: '630A – 6300A | 3P & 4P',
     summary:
@@ -165,7 +165,7 @@ export const PRODUCTS = [
     category: 'switchgear',
     name: 'Molded Case Circuit Breakers (MCCB)',
     partSeries: 'EasyPact CVS / NSX • SENTRON 3VA • L&T D-Sine',
-    brands: ['Schneider Electric', 'Siemens', 'L&T (Lauritz Knudsen)'],
+    brands: ['Schneider Electric', 'Siemens', 'Lauritz Knudsen (L&K / L&T)'],
     image: '/images/prod-mccb.jpg',
     rating: '16A – 1600A | 25kA – 70kA',
     summary:
@@ -177,7 +177,7 @@ export const PRODUCTS = [
     category: 'switchgear',
     name: 'DIN-Rail MCBs, RCCBs & Isolators',
     partSeries: 'Acti9 iC60N • SENTRON 5SL / 5SM • L&T AU & Exora',
-    brands: ['Schneider Electric', 'Siemens', 'L&T (Lauritz Knudsen)'],
+    brands: ['Schneider Electric', 'Siemens', 'Lauritz Knudsen (L&K / L&T)'],
     image: '/images/prod-mcb-real.jpg',
     rating: '0.5A – 125A | 10kA Breaking',
     summary:
@@ -189,7 +189,7 @@ export const PRODUCTS = [
     category: 'contactors',
     name: 'AC/DC Power & Capacitor Contactors',
     partSeries: 'SIRIUS 3TF / 3RT • TeSys D (LC1D) • L&T MNX / MCX',
-    brands: ['Siemens', 'Schneider Electric', 'L&T (Lauritz Knudsen)'],
+    brands: ['Siemens', 'Schneider Electric', 'Lauritz Knudsen (L&K / L&T)'],
     image: '/images/prod-contactor.jpg',
     rating: '9A – 800A | AC-3 & AC-6b Duty',
     summary:
@@ -201,7 +201,7 @@ export const PRODUCTS = [
     category: 'contactors',
     name: 'MPCBs, Overload Relays & Starters',
     partSeries: 'SIRIUS 3RV / 3UA • TeSys GV2 / GV3 • L&T MO Starters',
-    brands: ['Siemens', 'Schneider Electric', 'L&T (Lauritz Knudsen)'],
+    brands: ['Siemens', 'Schneider Electric', 'Lauritz Knudsen (L&K / L&T)'],
     image: '/images/prod-mpcb-overload.jpg',
     rating: '0.1A – 100A | Phase-Loss Safe',
     summary:
@@ -297,7 +297,7 @@ export const PRODUCTS = [
     category: 'meters',
     name: 'Digital Energy, VAF Meters & APFC Relays',
     partSeries: 'Schneider PowerLogic • Siemens PAC • L&T Quasar / Integra',
-    brands: ['Schneider Electric', 'Siemens', 'L&T (Lauritz Knudsen)'],
+    brands: ['Schneider Electric', 'Siemens', 'Lauritz Knudsen (L&K / L&T)'],
     image: '/images/prod-meter.jpg',
     rating: 'Class 0.5S / 1.0 | RS-485 Modbus',
     summary:
@@ -309,7 +309,7 @@ export const PRODUCTS = [
     category: 'control',
     name: 'Push Buttons, Pilot Lamps & Digital Timers',
     partSeries: 'Harmony XB4/XB5 • Siemens 3SU1 / 7PU • Monitoring Relays',
-    brands: ['Schneider Electric', 'Siemens', 'L&T (Lauritz Knudsen)'],
+    brands: ['Schneider Electric', 'Siemens', 'Lauritz Knudsen (L&K / L&T)'],
     image: '/images/prod-timers-pushbuttons.jpg',
     rating: '22.5mm Cutout | IP65 / IP67',
     summary:
@@ -333,7 +333,7 @@ export const PRODUCTS = [
     category: 'accessories',
     name: 'HRC Fuses, APFC Capacitors & Current Transformers',
     partSeries: 'Siemens 3NA DIN • L&T / Schneider MPP Capacitors & CTs',
-    brands: ['Siemens', 'Schneider Electric', 'L&T (Lauritz Knudsen)'],
+    brands: ['Siemens', 'Schneider Electric', 'Lauritz Knudsen (L&K / L&T)'],
     image: '/images/prod-fuses-capacitors.jpg',
     rating: '2A – 800A HRC | 1 – 50 kVAr',
     summary:
@@ -345,7 +345,7 @@ export const PRODUCTS = [
     category: 'accessories',
     name: 'IP67 Industrial Plugs, Sockets & Enclosures',
     partSeries: 'Schneider PratiKa • Siemens • Weatherproof Junction Boxes',
-    brands: ['Schneider Electric', 'Siemens', 'L&T (Lauritz Knudsen)'],
+    brands: ['Schneider Electric', 'Siemens', 'Lauritz Knudsen (L&K / L&T)'],
     image: '/images/prod-plug-socket.jpg',
     rating: '16A – 125A | 3P / 4P / 5P',
     summary:
