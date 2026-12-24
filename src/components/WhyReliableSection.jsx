@@ -43,8 +43,9 @@ export default function WhyReliableSection() {
               </span>
             </h2>
             <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
-              Serving OEM machine builders, electrical panel fabricators, and manufacturing plants
-              from the heart of Ahmedabad’s electrical market with authentic switchgear and
+              Known across Gujarat’s industrial corridors as Reliable Industrial (often searched
+              as Reliable Industries), we serve OEM machine builders, electrical panel fabricators,
+              and manufacturing plants from Gandhi Road, Ahmedabad with authentic switchgear and
               automation hardware.
             </p>
           </div>
