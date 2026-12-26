@@ -4,7 +4,7 @@ import { COMPANY_INFO } from '../data/catalog';
 
 export default function FloatingWhatsApp() {
   const defaultMessage = encodeURIComponent(
-    `Hello ${COMPANY_INFO.name}, I would like to inquire about Industrial Switchgear, Automation & Polycab products.`
+    'Hello Reliable Industrial, I would like to inquire about Industrial Switchgear, Automation'
   );
   const whatsappLink = `${COMPANY_INFO.whatsappUrl}?text=${defaultMessage}`;
 
