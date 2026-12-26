@@ -11,6 +11,7 @@ const BRAND_COLORS = {
   pf: '#059669',
   mitsubishi: '#DC2626',
   delta: '#0284C7',
+  polycab: '#EF4432',
 };
 
 export default function BrandMarqueeSection({ selectedBrand, onSelectBrand }) {
@@ -50,7 +51,7 @@ export default function BrandMarqueeSection({ selectedBrand, onSelectBrand }) {
             Authorised Channel Partners
           </span>
           <h2 className="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-[-0.025em] text-slate-900 leading-[1.1]">
-            Six Global Leaders.{' '}
+            Seven Leading Brands.{' '}
             <span className="font-serif-accent font-normal text-4xl sm:text-5xl lg:text-[56px] text-[#0B3B75]">
               Direct Factory Supply.
             </span>
@@ -66,6 +67,7 @@ export default function BrandMarqueeSection({ selectedBrand, onSelectBrand }) {
           {AUTHORISED_BRANDS.map((brand, index) => {
             const isActive = selectedBrand === brand.name;
             const accent = BRAND_COLORS[brand.id] || '#0B3B75';
+            const isWideFeatured = index === 6;
             return (
               <motion.article
                 key={brand.id}
@@ -75,6 +77,8 @@ export default function BrandMarqueeSection({ selectedBrand, onSelectBrand }) {
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.45, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
                 className={`group relative flex flex-col justify-between overflow-hidden rounded-3xl bg-white p-6 sm:p-7 transition-shadow duration-300 ${
+                  isWideFeatured ? 'sm:col-span-2 lg:col-span-3' : ''
+                } ${
                   isActive
                     ? 'ring-2 ring-[#C84016] shadow-[0_20px_50px_rgba(200,64,22,0.14)]'
                     : 'border border-slate-200/80 shadow-[0_6px_28px_rgba(15,23,42,0.05)] hover:shadow-[0_22px_48px_rgba(15,23,42,0.11)]'

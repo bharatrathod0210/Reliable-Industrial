@@ -66,6 +66,14 @@ export const AUTHORISED_BRANDS = [
     specialty: 'AC motor drives, DVP & AS controllers, DOP touch HMIs, servo drives, and DIN-rail SMPS.',
     series: ['MS300 & VFD-EL Drives', 'DVP & AS Series PLCs', 'DOP-100 Touch HMIs', 'ASDA Servo Systems', 'CliQ DIN-Rail SMPS', 'Temp Controllers'],
   },
+  {
+    id: 'polycab',
+    name: 'Polycab',
+    logo: '/logos/polycab.svg',
+    country: 'India',
+    specialty: 'Industrial XLPE armoured power cables, instrumentation & flexible wires, MCBs, RCCBs, and distribution boards.',
+    series: ['XLPE Armoured Cables', 'Control & Instrumentation', 'FR-LSH Panel Wires', 'Polycab MCB & RCCB', 'Solar DC Cables', 'Distribution Boards'],
+  },
 ];
 
 export const SCROLL_CHAPTERS = [
@@ -138,6 +146,7 @@ export const SCROLL_CHAPTERS = [
 export const PRODUCT_CATEGORIES = [
   { id: 'all', label: 'All Products' },
   { id: 'switchgear', label: 'Switchgear & Breakers' },
+  { id: 'cables', label: 'Cables & Panel Wires' },
   { id: 'contactors', label: 'Contactors & Starters' },
   { id: 'drives', label: 'AC Drives & Servo' },
   { id: 'plc-hmi', label: 'PLC, HMI & SMPS' },
@@ -176,13 +185,25 @@ export const PRODUCTS = [
     id: 'mcb-rccb-protection',
     category: 'switchgear',
     name: 'DIN-Rail MCBs, RCCBs & Isolators',
-    partSeries: 'Acti9 iC60N • SENTRON 5SL / 5SM • L&T AU & Exora',
-    brands: ['Schneider Electric', 'Siemens', 'Lauritz Knudsen (L&K / L&T)'],
+    partSeries: 'Acti9 iC60N • SENTRON 5SL / 5SM • L&T AU • Polycab Switchgear',
+    brands: ['Schneider Electric', 'Siemens', 'Lauritz Knudsen (L&K / L&T)', 'Polycab'],
     image: '/images/prod-mcb-real.jpg',
     rating: '0.5A – 125A | 10kA Breaking',
     summary:
       'B, C, and D curve Miniature Circuit Breakers alongside 30mA/100mA/300mA earth-leakage RCCBs and modular load-break isolators.',
     highlights: ['1P / 2P / 3P / 4P Options', '30mA–300mA Earth Leakage Safe', 'Snap-Fit DIN Rail Mounting'],
+  },
+  {
+    id: 'polycab-industrial-cables',
+    category: 'cables',
+    name: 'Armoured Power, Control & Panel Cables',
+    partSeries: 'Polycab XLPE / PVC Armoured • Instrumentation • FR-LSH Flexible',
+    brands: ['Polycab'],
+    image: '/images/prod-cables-power.jpg',
+    rating: '1.1 kV – 33 kV | 0.5 – 1000 Sq.mm',
+    summary:
+      'Heavy-duty copper and aluminium XLPE armoured power cables, shielded control & instrumentation cables, and FR-LSH/FRLS flexible panel wiring.',
+    highlights: ['99.97% Pure Electrolytic Copper', 'FRLS / LSZH Fire-Safe Insulation', 'IS 7098 & IEC Certified'],
   },
   {
     id: 'power-contactors',

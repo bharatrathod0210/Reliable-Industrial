@@ -91,7 +91,7 @@ export default function HeroSection({ onSelectBrand }) {
           >
             Authorised supply across{' '}
             <span className="text-white font-semibold">
-              Schneider Electric, Siemens, L&amp;T, Pepperl+Fuchs, Mitsubishi Electric &amp; Delta
+              Schneider Electric, Siemens, L&amp;T, Pepperl+Fuchs, Mitsubishi Electric, Delta &amp; Polycab
             </span>
             . Technical engineering support by{' '}
             <span className="text-sky-200 font-medium">
@@ -170,7 +170,7 @@ export default function HeroSection({ onSelectBrand }) {
       {/* Bottom Official Partner Logos Dock */}
       <div className="relative z-10 border-t border-white/10 bg-white/[0.97] backdrop-blur-xl">
         <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 items-center">
+          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3 items-center">
             {AUTHORISED_BRANDS.map((brand) => (
               <motion.button
                 key={brand.id}

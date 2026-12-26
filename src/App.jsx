@@ -7,6 +7,7 @@ import FreezeShowcaseSection from './components/FreezeShowcaseSection';
 import ProductCatalogSection from './components/ProductCatalogSection';
 import WhyReliableSection from './components/WhyReliableSection';
 import ContactAndFooter from './components/ContactAndFooter';
+import FloatingWhatsApp from './components/FloatingWhatsApp';
 import { scrollToSection } from './utils/scrollToSection';
 
 export default function App() {
@@ -48,6 +49,7 @@ export default function App() {
         </main>
 
         <ContactAndFooter />
+        <FloatingWhatsApp />
       </div>
     </MotionConfig>
   );

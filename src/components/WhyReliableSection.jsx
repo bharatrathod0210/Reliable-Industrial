@@ -10,7 +10,7 @@ import {
 const FAQS = [
   {
     q: 'Are all switchgear and automation products supplied with OEM warranty?',
-    a: 'Yes. Reliable Industrial is an authorised channel partner for Schneider Electric, Siemens, L&T (Lauritz Knudsen), Pepperl+Fuchs (P&F), Mitsubishi Electric, and Delta Electronics. Every product ships factory-sealed with genuine manufacturer warranty.',
+    a: 'Yes. Reliable Industrial is an authorised channel partner for Schneider Electric, Siemens, Lauritz Knudsen (L&K / L&T), Pepperl+Fuchs (P&F), Mitsubishi Electric, Delta Electronics, and Polycab. Every product ships factory-sealed with genuine manufacturer warranty.',
   },
   {
     q: 'Do you assist with part selection and technical cross-referencing?',

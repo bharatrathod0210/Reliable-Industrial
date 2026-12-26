@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="160" viewBox="0 0 520 160" fill="none">
+  <defs>
+    <linearGradient id="polycabO" x1="158" y1="22" x2="105" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D946EF" />
+      <stop offset="32%" stop-color="#8B5CF6" />
+      <stop offset="64%" stop-color="#0EA5E9" />
+      <stop offset="88%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#EF4432" />
+    </linearGradient>
+  </defs>
+
+  <!-- P -->
+  <path d="M18 104V24h33c17 0 28 9.5 28 24.5S68 73 51 73H33v31H18zm15-44h17c9.2 0 14.5-4.4 14.5-11.5S59.2 37 50 37H33v23z" fill="#EF4432"/>
+
+  <!-- Signature Open Gradient O Ring -->
+  <path
+    d="M148 39c-6.8-8.8-17.2-14.2-29-14.2-21 0-37 16.5-37 39.2 0 22.8 16 39.2 37 39.2 21.2 0 36.8-16 36.8-38.4 0-3.5-.4-6.9-1.2-10.1"
+    stroke="url(#polycabO)"
+    stroke-width="14.5"
+    stroke-linecap="round"
+    fill="none"
+  />
+
+  <!-- L -->
+  <path d="M174 24h15v66.5h38V104h-53V24z" fill="#EF4432"/>
+
+  <!-- Y -->
+  <path d="M248 69.5L218 24h17.5l20.2 32.5L276 24h17.2l-30.2 45.5V104h-15V69.5z" fill="#EF4432"/>
+
+  <!-- C -->
+  <path d="M339.5 105.5c-23.5 0-40.5-16.5-40.5-41.5s17-41.5 40.5-41.5c13.8 0 25.5 5.4 33 15.2l-11.8 9c-5-6.8-12.4-10.5-21.2-10.5-14.6 0-24.8 11.4-24.8 27.8s10.2 27.8 24.8 27.8c9 0 16.5-3.8 21.8-10.8l11.8 8.8c-7.5 10-19.4 15.7-33.6 15.7z" fill="#EF4432"/>
+
+  <!-- A -->
+  <path d="M407 24h16l32.5 80h-16.2l-6.8-17.8h-35L390.8 104H375l32-80zm19.8 49l-11.8-31.2L403.2 73h23.6z" fill="#EF4432"/>
+
+  <!-- B -->
+  <path d="M463 24h33.5c14.8 0 24.5 7.4 24.5 19.2 0 8.2-4.6 14.5-12.2 17.3 9.4 2.6 15.2 9.8 15.2 19.7 0 13.5-10.5 23.8-27.5 23.8H463V24zm15 32.5h16.5c7.5 0 12-3.6 12-9.8s-4.5-9.7-12-9.7H478v19.5zm0 34.5h18c8.5 0 13.5-4 13.5-10.8s-5-10.7-13.5-10.7H478V91z" fill="#EF4432"/>
+
+  <!-- IDEAS. CONNECTED. -->
+  <text
+    x="20"
+    y="144"
+    fill="#475569"
+    font-family="Segoe UI, Arial, Helvetica, sans-serif"
+    font-size="23"
+    font-weight="500"
+    letter-spacing="1.6"
+  >IDEAS. CONNECTED.</text>
+</svg>
